@@ -1,5 +1,10 @@
-<h1 align="center">Hi, I'm Muhammad Talha Mazhar 👋</h1>
-<h3 align="center">Machine Learning Engineer | Computer Vision | NLP | Full-Stack AI Developer | Automation</h3>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Muhammad%20Talha%20Mazhar&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Machine%20Learning%20Engineer%20%7C%20Computer%20Vision%20%7C%20NLP%20%7C%20Full-Stack%20AI%20Developer&descAlignY=58&descSize=16" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/httpstalha"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2C9FDB&center=true&vCenter=true&width=650&lines=Building+one+AI+project+every+day;Machine+Learning+%7C+Computer+Vision+%7C+NLP;Turning+real+problems+into+working+AI+products" alt="Typing SVG" /></a>
+</p>
 
 <p align="center">
   <a href="https://linkedin.com/in/mtalhamazhar"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -284,7 +289,22 @@ Boosts Domain Rating (DR) and authority by connecting brands with high-DA (50+) 
 
 ### 📊 GitHub Stats
 
-<p align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=httpstalha&show_icons=true&count_private=true&theme=default&cache_seconds=1800" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=httpstalha&layout=compact&cache_seconds=1800" /> </p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=httpstalha&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&cache_seconds=1800" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=httpstalha&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=httpstalha&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=httpstalha&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=httpstalha&theme=tokyonight&no-frame=true&margin-w=15&column=7" />
+</p>
 
 ---
 
@@ -293,3 +313,7 @@ Boosts Domain Rating (DR) and authority by connecting brands with high-DA (50+) 
 [LinkedIn](https://linkedin.com/in/mtalhamazhar) · [GitHub](https://github.com/httpstalha) · [Kaggle](https://www.kaggle.com/mtalhamazhar) · [Portfolio](https://muhammad-talha-mazhar.vercel.app/) · [Resume](https://muhammad-talha-mazhar.vercel.app/resume.pdf) · [Facebook](https://www.facebook.com/share/1HDYRsPmDL/?mibextid=wwXIfr) · [Email](mailto:talhamazhardmt@gmail.com)
 
 Thanks for visiting — let's build something great together! 🚀
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
+</p>
