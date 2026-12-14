@@ -151,6 +151,35 @@ I enjoy turning complex data into actionable, decision-support systems across he
 
 ---
 
+### 📅 Daily AI Projects — 17 shipped
+
+One complete, tested project a day, each solving a real market problem —
+rotating across NLP, computer vision, cybersecurity, finance, education,
+logistics, agriculture, health, energy and local Pakistani problems.
+Every repo ships with tests and CI.
+
+| Project | What it does |
+| --- | --- |
+| [FlowGuard — Water Monitor](https://github.com/httpstalha/flowguard-water-monitor) | Detects water leaks (tank overflow, pipe leaks) from flow data and forecasts upcoming usage |
+| [RentLens — Rent Estimator](https://github.com/httpstalha/rentlens-rent-estimator) | ML estimate of fair monthly rent for a house/flat from area, size, rooms and bathrooms |
+| [PhishSift — URL Detector](https://github.com/httpstalha/phishsift-url-detector) | Explainable offline checker that flags phishing/scam links (fake bank/JazzCash SMS links) without opening them |
+| [TicketSift — Roman Urdu](https://github.com/httpstalha/ticketsift-roman-urdu) | Classifies Roman Urdu + English support tickets by category, urgency and sentiment, and routes them |
+| [Solar Panel Sizing Estimator](https://github.com/httpstalha/ai-solar-panel-sizing-estimator-pakistan) | Rooftop solar sizing for Pakistani homes: panels, inverter, battery and payback |
+| [Air Quality Health Advisory](https://github.com/httpstalha/ai-air-quality-health-advisory-pakistan) | EPA-style AQI from pollutant readings with health guidance in English and Roman Urdu |
+| [Resume–Job Matcher](https://github.com/httpstalha/ai-resume-job-matcher-pakistan) | Explainable 0–100 resume ↔ job match score with matched/missing skills |
+| [Crop Leaf Disease Detector](https://github.com/httpstalha/ai-crop-leaf-disease-detector-pakistan) | Flags leaf disease from a photo with severity and next step for smallholder farmers |
+| [Delivery Route Optimizer](https://github.com/httpstalha/ai-delivery-route-optimizer-pakistan) | Last-mile route ordering for courier riders and small logistics firms |
+| [Student Dropout Risk Predictor](https://github.com/httpstalha/ai-student-dropout-risk-predictor) | Early-warning model for students at risk of dropping out |
+| [Pakistan SME Credit Risk Scorer](https://github.com/httpstalha/pakistan-sme-credit-risk-scorer) | Interpretable loan-default risk scoring for small businesses |
+| [OpenCV Document Scanner](https://github.com/httpstalha/opencv-document-scanner) | Turns a phone photo of a CNIC/bill/certificate into a flat, clean scan |
+| [E-commerce Demand Forecaster](https://github.com/httpstalha/ai-ecommerce-demand-forecaster) | 7–90 day demand forecast with reorder point and suggested order quantity |
+| [Review Sentiment Analyzer](https://github.com/httpstalha/ai-ecommerce-review-sentiment-analyzer) | Offline review sentiment by aspect, flagging reviews that need a reply first |
+| [Product Recommendation Engine](https://github.com/httpstalha/ai-ecommerce-product-recommendation-engine) | Self-hosted "customers also bought" recommendations for small stores |
+| [Product Description Generator](https://github.com/httpstalha/ai-ecommerce-product-description-generator) | Search-friendly product descriptions from name, features, price and tone |
+| [RAG Support Assistant](https://github.com/httpstalha/rag-ecommerce-support-assistant) | Answers customer questions only from the store's own documents, with citations |
+
+---
+
 ### 🚀 Featured Projects
 
 **🧠 AI Recruitment & Resume Screening**
